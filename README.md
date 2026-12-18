@@ -231,3 +231,13 @@
 
 
 
+
+---
+
+## 2026-12 实验记录：时空块 / 多视角 JEPA / 共享 z
+
+- [essay-spaceblock-thickness.md](essay-spaceblock-thickness.md) — 《时空块、切法与厚度：多视角 JEPA 的一条路线》（2026-12-18）
+  CIFAR-10 57.17% / MetaWorld 87.7% / 中英 68.7% / Lean 92.7% / 过程 94.3% / 零样本 LLM 2.3%
+- [essay-shared-z.md](essay-shared-z.md) — 《共享 z：几何动画、联合训练与“下一个表示”》（2026-12-18 晚）
+  geom_v1 几何动画 → exp63 文字↔视频 91.25% → exp64 共享 z → exp65 加 vidnext 75% / txtnext 34.2%
+- 代码：`code/jepa-2026-12/`（exp62–65）
