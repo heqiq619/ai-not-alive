@@ -189,14 +189,13 @@ exp65 是“共享表示空间”的**近似**，不是最终形态。
 
 ## 8. 文件
 
-```
-exp62_geom_data.py      geom_v1 生成
-exp63_geom_align.py     文字 ↔ 视频对齐
-exp64_shared_z.py       共享 z 多任务
-exp65_shared_next.py    共享 z + next
-data\geom_v1.npz        1200×16×64×64 + states + params + text_nl + text_formula
-exp63\g1*  exp64\sz1*  exp65\nx1*   (ckpt / curve.json / curve.png / log)
-交接-21.md §509–512
-```
+本仓库（`code/jepa-2026-12/`）：
 
-下午那篇：《时空块、切法与厚度：多视角 JEPA 的一条路线》（同目录）
+- `exp62_geom_data.py` — geom_v1 生成
+- `exp63_geom_align.py` — 文字 ↔ 视频对齐
+- `exp64_shared_z.py` — 共享 z 多任务
+- `exp65_shared_next.py` — 共享 z + next
+
+数据与曲线（大文件，未随仓库上传）：geom_v1.npz（1200×16×64×64 + states + params + text_nl + text_formula），以及 exp63/g1、exp64/sz1、exp65/nx1 的 ckpt / curve / log。
+
+下午那篇：[《时空块、切法与厚度：多视角 JEPA 的一条路线》](essay-spaceblock-thickness.md)

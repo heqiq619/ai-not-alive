@@ -4,7 +4,9 @@
 2026-12-18
 
 > 何淇 · 与 DeepSeek（AI）协作
-> 数字生命系列 · 实验记录（草稿）
+> 数字生命系列 · 实验记录
+>
+> 续篇（2026-12-18 晚）：[《共享 z：几何动画、联合训练与“下一个表示”》](essay-shared-z.md)
 
 ---
 
@@ -202,15 +204,28 @@ masking 34.84 · 多尺度（像素）39.62 · delta 37.70 · delta+多尺度 39
 - frompred 的字符 CE 是“辅助目标”（带梯度），不是“检验”。
 - “无词表”=目标不是词表分类；输入仍用字符级 tokenizer。
 
-## 6. 数据与文件（都在 C:\DS\数字生命\）
+## 6. 数据来源与复现
+
+数据都是公开的：
+
+- CIFAR-10 — https://www.cs.toronto.edu/~kriz/cifar.html
+- MetaWorld（MT10）— https://github.com/Farama-Foundation/Metaworld
+- OPUS-100（en–zh）— https://huggingface.co/datasets/Helsinki-NLP/opus-100
+- Lean Workbook — https://huggingface.co/datasets/InternLM/Lean-Workbook
+- LeanDojo-filtered — https://huggingface.co/datasets/LLParallax/LeanDojo-filtered
+- Qwen2.5-0.5B（零样本对照）— https://huggingface.co/Qwen/Qwen2.5-0.5B
+
+本系列的记录与代码（本仓库）：
+
+- 夜间的后续实验脚本：`code/jepa-2026-12/`（exp62–65：几何动画 → 文字↔视频 → 共享 z → 下一个表示）
+- 本文的后续篇：[《共享 z：几何动画、联合训练与“下一个表示”》](essay-shared-z.md)
+- 本文对应的实验（exp31–61）的脚本与曲线在作者本地的实验目录，未随本文上传；本文给出了数字与曲线节点。
+
+本文用到的实验编号：
 
 ```
 CIFAR-10:  exp31..exp42 (frompred / InfoNCE)
 MetaWorld: exp53 (collect) / exp54..55 (双相机 InfoNCE + frompred)
 文本:      exp45..51 (Tatoeba -> OPUS-100 20M), exp52 (next-char probe)
 Lean:      exp56 (NL↔formal), exp57/58/61 (过程预测), exp60 (Qwen 零样本)
-数据:      data\opus100\  data\leanworkbook\  data\leandojo\  data\metaworld_mt10_pilot_act.npz
-曲线:      exp51\opus20m_curve.png  exp56\math1_curve.png  exp57\step1_curve.png
-           exp58\step20m_curve.png  exp61\lj1_curve.png
-交接:      交接-21.md §491–§506
 ```
