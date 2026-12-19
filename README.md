@@ -241,3 +241,6 @@
 - [essay-shared-z.md](essay-shared-z.md) — 《共享 z：几何动画、联合训练与“下一个表示”》（2026-12-18 晚）
   geom_v1 几何动画 → exp63 文字↔视频 91.25% → exp64 共享 z → exp65 加 vidnext 75% / txtnext 34.2%
 - 代码：`code/jepa-2026-12/`（exp62–65）
+
+- [essay-next-representation.md](essay-next-representation.md) — 《下一个表示：10M 小模型能学到多高？》（2026-12-19）
+  10.3M：256 选 1 top1 .9297（chance .0039；copy baseline .86–.91）；50M 从零 .9180 只短暂超 copy；增量 1–6 点
