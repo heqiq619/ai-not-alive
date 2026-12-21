@@ -244,3 +244,6 @@
 
 - [essay-next-representation.md](essay-next-representation.md) — 《下一个表示：10M 小模型能学到多高？》（2026-12-19）
   10.3M：256 选 1 top1 .9297（chance .0039；copy baseline .86–.91）；50M 从零 .9180 只短暂超 copy；增量 1–6 点
+
+- [essay-strict-multimodality.md](essay-strict-multimodality.md) — 《严格意义上的多模态是否存在？》（2026-12-21）
+  严格=无损对应 → 不可算尽 ⇒ 不存在；实际只有粗粒化下“够用”的对齐
