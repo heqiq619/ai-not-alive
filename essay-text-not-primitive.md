@@ -4,7 +4,7 @@
 
 **何淇**（独立研究者）· 与 DeepSeek（AI）协作
 
-DOI: [10.5281/zenodo.25512406](https://doi.org/10.5281/zenodo.25512406)
+DOI: [10.5281/zenodo.25514688](https://doi.org/10.5281/zenodo.25514688)（concept DOI: [10.5281/zenodo.25512405](https://doi.org/10.5281/zenodo.25512405)）
 
 ---
 
