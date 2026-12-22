@@ -247,3 +247,6 @@
 
 - [essay-strict-multimodality.md](essay-strict-multimodality.md) — 《严格意义上的多模态是否存在？》（2026-12-21）
   严格=无损对应 → 不可算尽 ⇒ 不存在；实际只有粗粒化下“够用”的对齐
+
+- [essay-text-not-primitive.md](essay-text-not-primitive.md) — 《文字不是原语——为什么我们做「下一个表示」》（草稿 v0.1，2026-12-22）
+  为什么做「下一个表示」：文字不是原语、没有固定步骤的表示、多视角保了什么、掉信息与平滑化的问题、6 个开放问题
